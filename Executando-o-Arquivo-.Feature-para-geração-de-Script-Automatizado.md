@@ -1,4 +1,4 @@
-A instalação e utilização da ferramenta Aquila é simples, são necessários apenas alguns passos que serão descritos a seguir.
+A Execução do seu arquivo ._feature _é uma parte do _framework _aquila que está em desenvolvimento e receberá melhorias me breve, por enquanto, se faz necessário executar utilizando o terminal de seu sistema operacional. O passo a passo para efetuar a geração dos scripts via terminal será descrito a seguir.
 
 1. Primeiramente você precisará fazer download do projeto, importar o projeto para o eclipse IDE e gerar um arquivo java executável (.jar);
 2. Agora abra o terminar utilizado pelo seu sistema operacional (no caso do windows cmd);
